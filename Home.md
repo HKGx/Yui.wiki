@@ -1,1 +1,2 @@
-Welcome to the Yui wiki!
+## Commands
+[COMMANDS](https://github.com/HkgStudio/Yui/wiki/Commands)
