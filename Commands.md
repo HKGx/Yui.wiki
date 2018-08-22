@@ -16,7 +16,7 @@
 | lang    | modrole or admin |                                     | !lang \<langCode>     | set language in guild (pl or en)                                  |
 | prefix  | modrole or admin |                                     | !prefix \<prefix>     | set prefix in guild                                               |
 | clear   | modrole or admin |                                     | !clear \<amount>      | clears x messages with limit of 100                               |
-| rm      | modrole or admin | use external emojis and add reactions | !rm \<roles> \<emojis> | creates reactionmessage. array is created like this [role1|role2] |
+| rm      | modrole or admin | use external emojis and add reactions | !rm \<roles> \<emojis> | creates reactionmessage. array is created like this [role1\|role2] |
 ##
 
 
